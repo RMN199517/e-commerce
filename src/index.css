@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Miniver&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "poppins";
+}
+
+.bg{
+  background: url("./assets/imgs/Banner/banner.png");
+  background-size: cover;
+  height: 90vh;
+}
